@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "name": "Félix Marchenay",
+    "email": "felix@gmail.com",
+    "preferences_prompt": "Je suis développeur backend Go avec 5 ans d'expérience. Je cherche une startup ou scale-up, pas d'ESN ni de grand groupe corporate, pas de secteur finance/assurance/défense. Télétravail au moins 3 jours/semaine. Salaire > 60k€. Stack moderne (Go, Rust, cloud natif)."
+  },
+  "sources": {
+    "scrape_interval": "6h"
+  },
+  "notification": {
+    "send_interval": "24h",
+    "min_score": 1
+  },
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "username": "felix@gmail.com"
+  },
+  "claude": {
+    "model": "claude-haiku-4-5-20251001"
+  }
+}
